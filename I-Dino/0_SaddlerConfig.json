@@ -2795,7 +2795,7 @@
 			{
 				"issaddlerplus": false,
 				"saddleclassref": "/SDinoVariants/S-Scorpion/Saddle/PrimalItemArmor_Scorpion_Platform.PrimalItemArmor_Scorpion_Platform_C",
-				"armorvalue": 300,
+				"armorvalue": 250,
 				"durability": 750,
 				"quality": 5,
 				"amount": 1
@@ -2811,7 +2811,7 @@
 			{
 				"issaddlerplus": true,
 				"saddleclassref": "/SDinoVariants/S-Scorpion/Saddle/PrimalItemArmor_Scorpion_Platform.PrimalItemArmor_Scorpion_Platform_C",
-				"armorvalue": 300,
+				"armorvalue": 250,
 				"durability": 750,
 				"quality": 5,
 				"amount": 10
