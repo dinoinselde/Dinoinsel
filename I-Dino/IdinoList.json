@@ -6885,5 +6885,25 @@
 			8,
 			9
 		]
+	},
+	"BD-349":
+	{
+		"dinostringref": "/SDinoVariants/S-Scorpion/S-Scorpion_Character_BP.S-Scorpion_Character_BP_C",
+		"dinonametag": "Titanoscorpius",
+		"dinodescription": "S-Titanoscorpius",
+		"hasegg": true,
+		"tameable": true,
+		"isalpha": false,
+		"isboss": false,
+		"softdinoclass": "/SDinoVariants/S-Scorpion/S-Scorpion_Character_BP.S-Scorpion_Character_BP_C",
+		"possiblestats": [
+			0,
+			1,
+			3,
+			4,
+			7,
+			8,
+			9
+		]
 	}
 }
