@@ -1058,17 +1058,6 @@
 		},
 		"DS-95":
 		{
-			"dinoindex": 92,
-			"dinoname": "Liopleurodon",
-			"forpillartag": "Idino_Normal",
-			"allowgendar": false,
-			"allowablestats": "((0, 0),(1, 0),(4, 0),(7, 0),(8, 0),(9, 0))",
-			"statbase": "",
-			"reducepointschoosen": [],
-			"bitmaskbool": 8
-		},
-		"DS-96":
-		{
 			"dinoindex": 299,
 			"dinoname": "Lumina",
 			"forpillartag": "Idino_Normal",
@@ -1078,7 +1067,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-97":
+		"DS-96":
 		{
 			"dinoindex": 10,
 			"dinoname": "Lymantria",
@@ -1089,7 +1078,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-98":
+		"DS-97":
 		{
 			"dinoindex": 91,
 			"dinoname": "Lystrosaurus",
@@ -1100,7 +1089,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-99":
+		"DS-98":
 		{
 			"dinoindex": 303,
 			"dinoname": "Magmasaur",
@@ -1111,7 +1100,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-100":
+		"DS-99":
 		{
 			"dinoindex": 274,
 			"dinoname": "Malwyn",
@@ -1122,7 +1111,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-101":
+		"DS-100":
 		{
 			"dinoindex": 90,
 			"dinoname": "Mammoth",
@@ -1133,7 +1122,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-102":
+		"DS-101":
 		{
 			"dinoindex": 162,
 			"dinoname": "Managarmr",
@@ -1144,7 +1133,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-103":
+		"DS-102":
 		{
 			"dinoindex": 11,
 			"dinoname": "Mantis",
@@ -1155,7 +1144,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-104":
+		"DS-103":
 		{
 			"dinoindex": 89,
 			"dinoname": "Manta",
@@ -1166,7 +1155,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-105":
+		"DS-104":
 		{
 			"dinoindex": 41,
 			"dinoname": "Megaloceros",
@@ -1177,7 +1166,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-106":
+		"DS-105":
 		{
 			"dinoindex": 84,
 			"dinoname": "Megatherium",
@@ -1188,7 +1177,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-107":
+		"DS-106":
 		{
 			"dinoindex": 85,
 			"dinoname": "Megalosaurus",
@@ -1199,7 +1188,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-108":
+		"DS-107":
 		{
 			"dinoindex": 87,
 			"dinoname": "Megalodon",
@@ -1210,7 +1199,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-109":
+		"DS-108":
 		{
 			"dinoindex": 88,
 			"dinoname": "Megalania",
@@ -1221,7 +1210,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-110":
+		"DS-109":
 		{
 			"dinoindex": 256,
 			"dinoname": "Megaraptor",
@@ -1232,7 +1221,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-111":
+		"DS-110":
 		{
 			"dinoindex": 300,
 			"dinoname": "Megachelon",
@@ -1243,7 +1232,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-112":
+		"DS-111":
 		{
 			"dinoindex": 158,
 			"dinoname": "Mek",
@@ -1254,7 +1243,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-113":
+		"DS-112":
 		{
 			"dinoindex": 82,
 			"dinoname": "Mesopithecus",
@@ -1265,7 +1254,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-114":
+		"DS-113":
 		{
 			"dinoindex": 83,
 			"dinoname": "Microraptor",
@@ -1276,7 +1265,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-115":
+		"DS-114":
 		{
 			"dinoindex": 278,
 			"dinoname": "Minotaur",
@@ -1287,7 +1276,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-116":
+		"DS-115":
 		{
 			"dinoindex": 21,
 			"dinoname": "Morellatops",
@@ -1298,7 +1287,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-117":
+		"DS-116":
 		{
 			"dinoindex": 81,
 			"dinoname": "Mosasaurus",
@@ -1309,7 +1298,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-118":
+		"DS-117":
 		{
 			"dinoindex": 80,
 			"dinoname": "Moschops",
@@ -1320,7 +1309,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-119":
+		"DS-118":
 		{
 			"dinoindex": 261,
 			"dinoname": "Ossidon",
@@ -1331,7 +1320,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-120":
+		"DS-119":
 		{
 			"dinoindex": 79,
 			"dinoname": "Otter",
@@ -1342,7 +1331,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-121":
+		"DS-120":
 		{
 			"dinoindex": 77,
 			"dinoname": "Oviraptor",
@@ -1353,7 +1342,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-122":
+		"DS-121":
 		{
 			"dinoindex": 45,
 			"dinoname": "Ovis",
@@ -1364,7 +1353,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-123":
+		"DS-122":
 		{
 			"dinoindex": 75,
 			"dinoname": "Pachyrhinosaurus",
@@ -1375,7 +1364,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-124":
+		"DS-123":
 		{
 			"dinoindex": 76,
 			"dinoname": "Pachy",
@@ -1386,7 +1375,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-125":
+		"DS-124":
 		{
 			"dinoindex": 302,
 			"dinoname": "Palaeoctopus",
@@ -1397,7 +1386,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-126":
+		"DS-125":
 		{
 			"dinoindex": 72,
 			"dinoname": "Paraceratherium",
@@ -1408,7 +1397,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-127":
+		"DS-126":
 		{
 			"dinoindex": 73,
 			"dinoname": "Parasaur",
@@ -1419,7 +1408,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-128":
+		"DS-127":
 		{
 			"dinoindex": 304,
 			"dinoname": "Parrot",
@@ -1430,7 +1419,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-129":
+		"DS-128":
 		{
 			"dinoindex": 71,
 			"dinoname": "Pegomastax",
@@ -1441,7 +1430,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-130":
+		"DS-129":
 		{
 			"dinoindex": 70,
 			"dinoname": "Pelagornis",
@@ -1452,7 +1441,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-131":
+		"DS-130":
 		{
 			"dinoindex": 69,
 			"dinoname": "Phiomia",
@@ -1463,7 +1452,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-132":
+		"DS-131":
 		{
 			"dinoindex": 9,
 			"dinoname": "Phoenix",
@@ -1474,7 +1463,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-133":
+		"DS-132":
 		{
 			"dinoindex": 67,
 			"dinoname": "Plesiosaur",
@@ -1485,7 +1474,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-134":
+		"DS-133":
 		{
 			"dinoindex": 203,
 			"dinoname": "Poison Wyvern",
@@ -1496,7 +1485,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-135":
+		"DS-134":
 		{
 			"dinoindex": 66,
 			"dinoname": "Procoptodon",
@@ -1507,7 +1496,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-136":
+		"DS-135":
 		{
 			"dinoindex": 64,
 			"dinoname": "Pteranodon",
@@ -1518,7 +1507,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-137":
+		"DS-136":
 		{
 			"dinoindex": 46,
 			"dinoname": "Pulmonoscorpius",
@@ -1529,7 +1518,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-138":
+		"DS-137":
 		{
 			"dinoindex": 63,
 			"dinoname": "Purlovia",
@@ -1540,7 +1529,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-139":
+		"DS-138":
 		{
 			"dinoindex": 172,
 			"dinoname": "Pyromane",
@@ -1551,7 +1540,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-140":
+		"DS-139":
 		{
 			"dinoindex": 288,
 			"dinoname": "Pyro Drakara",
@@ -1562,7 +1551,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-141":
+		"DS-140":
 		{
 			"dinoindex": 60,
 			"dinoname": "Quetzal",
@@ -1573,7 +1562,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-142":
+		"DS-141":
 		{
 			"dinoindex": 56,
 			"dinoname": "Raptor",
@@ -1584,7 +1573,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-143":
+		"DS-142":
 		{
 			"dinoindex": 188,
 			"dinoname": "Ravager",
@@ -1595,7 +1584,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-144":
+		"DS-143":
 		{
 			"dinoindex": 178,
 			"dinoname": "Reaper King",
@@ -1606,7 +1595,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-145":
+		"DS-144":
 		{
 			"dinoindex": 2,
 			"dinoname": "Rex",
@@ -1617,7 +1606,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-146":
+		"DS-145":
 		{
 			"dinoindex": 52,
 			"dinoname": "Rhyniognatha",
@@ -1628,7 +1617,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-147":
+		"DS-146":
 		{
 			"dinoindex": 8,
 			"dinoname": "Rock Elemental",
@@ -1639,7 +1628,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-148":
+		"DS-147":
 		{
 			"dinoindex": 177,
 			"dinoname": "Rock Drake",
@@ -1650,7 +1639,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-149":
+		"DS-148":
 		{
 			"dinoindex": 179,
 			"dinoname": "Roll Rat",
@@ -1661,7 +1650,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-150":
+		"DS-149":
 		{
 			"dinoindex": 294,
 			"dinoname": "S-Acrocanthosaurus",
@@ -1672,7 +1661,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-151":
+		"DS-150":
 		{
 			"dinoindex": 208,
 			"dinoname": "S-Allosaurus",
@@ -1683,7 +1672,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-152":
+		"DS-151":
 		{
 			"dinoindex": 209,
 			"dinoname": "S-Ankylosaurus",
@@ -1694,7 +1683,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-153":
+		"DS-152":
 		{
 			"dinoindex": 243,
 			"dinoname": "S-Andrewsarchus",
@@ -1705,7 +1694,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-154":
+		"DS-153":
 		{
 			"dinoindex": 289,
 			"dinoname": "S-Argentavis",
@@ -1716,7 +1705,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-155":
+		"DS-154":
 		{
 			"dinoindex": 335,
 			"dinoname": "S-Araneo",
@@ -1727,7 +1716,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-156":
+		"DS-155":
 		{
 			"dinoindex": 210,
 			"dinoname": "S-Basilosaurus",
@@ -1738,7 +1727,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-157":
+		"DS-156":
 		{
 			"dinoindex": 211,
 			"dinoname": "S-Carcharodontosaurus",
@@ -1749,7 +1738,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-158":
+		"DS-157":
 		{
 			"dinoindex": 212,
 			"dinoname": "S-Cat",
@@ -1760,7 +1749,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-159":
+		"DS-158":
 		{
 			"dinoindex": 290,
 			"dinoname": "S-Castoroides",
@@ -1771,7 +1760,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-160":
+		"DS-159":
 		{
 			"dinoindex": 207,
 			"dinoname": "S-Ceratosaurus",
@@ -1782,7 +1771,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-161":
+		"DS-160":
 		{
 			"dinoindex": 213,
 			"dinoname": "S-Daeodon",
@@ -1793,7 +1782,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-162":
+		"DS-161":
 		{
 			"dinoindex": 214,
 			"dinoname": "S-Deinonychus",
@@ -1804,7 +1793,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-163":
+		"DS-162":
 		{
 			"dinoindex": 215,
 			"dinoname": "S-Deinosuchus",
@@ -1815,7 +1804,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-164":
+		"DS-163":
 		{
 			"dinoindex": 242,
 			"dinoname": "S-Desmodus",
@@ -1826,7 +1815,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-165":
+		"DS-164":
 		{
 			"dinoindex": 216,
 			"dinoname": "S-Dire Bear",
@@ -1837,7 +1826,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-166":
+		"DS-165":
 		{
 			"dinoindex": 244,
 			"dinoname": "S-Direwolf",
@@ -1848,7 +1837,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-167":
+		"DS-166":
 		{
 			"dinoindex": 217,
 			"dinoname": "S-Doedicurus",
@@ -1859,7 +1848,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-168":
+		"DS-167":
 		{
 			"dinoindex": 287,
 			"dinoname": "S-Dunkleosteus",
@@ -1870,7 +1859,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-169":
+		"DS-168":
 		{
 			"dinoindex": 219,
 			"dinoname": "S-Fasolasuchus",
@@ -1881,7 +1870,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-170":
+		"DS-169":
 		{
 			"dinoindex": 221,
 			"dinoname": "S-Fire Wyvern",
@@ -1892,7 +1881,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-171":
+		"DS-170":
 		{
 			"dinoindex": 347,
 			"dinoname": "S-Gargantar",
@@ -1903,7 +1892,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-172":
+		"DS-171":
 		{
 			"dinoindex": 348,
 			"dinoname": "S-Giganotosaurus",
@@ -1914,7 +1903,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-173":
+		"DS-172":
 		{
 			"dinoindex": 222,
 			"dinoname": "S-Griffin",
@@ -1925,7 +1914,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-174":
+		"DS-173":
 		{
 			"dinoindex": 223,
 			"dinoname": "S-Ice Wyvern",
@@ -1936,7 +1925,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-175":
+		"DS-174":
 		{
 			"dinoindex": 224,
 			"dinoname": "S-Lightning Wyvern",
@@ -1947,7 +1936,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-176":
+		"DS-175":
 		{
 			"dinoindex": 225,
 			"dinoname": "S-Maeguana",
@@ -1958,7 +1947,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-177":
+		"DS-176":
 		{
 			"dinoindex": 226,
 			"dinoname": "S-Maewing",
@@ -1969,7 +1958,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-178":
+		"DS-177":
 		{
 			"dinoindex": 227,
 			"dinoname": "S-Mantis",
@@ -1980,7 +1969,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-179":
+		"DS-178":
 		{
 			"dinoindex": 284,
 			"dinoname": "S-Managarmr",
@@ -1991,7 +1980,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-180":
+		"DS-179":
 		{
 			"dinoindex": 336,
 			"dinoname": "S-Magmasaur",
@@ -2002,7 +1991,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-181":
+		"DS-180":
 		{
 			"dinoindex": 343,
 			"dinoname": "S-Mammoth",
@@ -2013,7 +2002,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-182":
+		"DS-181":
 		{
 			"dinoindex": 228,
 			"dinoname": "S-Megalosaurus",
@@ -2024,7 +2013,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-183":
+		"DS-182":
 		{
 			"dinoindex": 241,
 			"dinoname": "S-Megaraptor",
@@ -2035,7 +2024,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-184":
+		"DS-183":
 		{
 			"dinoindex": 229,
 			"dinoname": "S-Mosasaurus",
@@ -2046,7 +2035,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-185":
+		"DS-184":
 		{
 			"dinoindex": 283,
 			"dinoname": "S-Ossidon",
@@ -2057,7 +2046,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-186":
+		"DS-185":
 		{
 			"dinoindex": 230,
 			"dinoname": "S-Otter",
@@ -2068,7 +2057,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-187":
+		"DS-186":
 		{
 			"dinoindex": 231,
 			"dinoname": "S-Plesiosaur",
@@ -2079,7 +2068,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-188":
+		"DS-187":
 		{
 			"dinoindex": 232,
 			"dinoname": "S-Poison Wyvern",
@@ -2090,7 +2079,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-189":
+		"DS-188":
 		{
 			"dinoindex": 206,
 			"dinoname": "S-Rex",
@@ -2101,7 +2090,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-190":
+		"DS-189":
 		{
 			"dinoindex": 233,
 			"dinoname": "S-Reaper King",
@@ -2112,7 +2101,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-191":
+		"DS-190":
 		{
 			"dinoindex": 204,
 			"dinoname": "S-Rhyniognatha",
@@ -2123,7 +2112,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-192":
+		"DS-191":
 		{
 			"dinoindex": 234,
 			"dinoname": "S-Rock Drake",
@@ -2134,7 +2123,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-193":
+		"DS-192":
 		{
 			"dinoindex": 235,
 			"dinoname": "S-Shinehorn",
@@ -2145,7 +2134,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-194":
+		"DS-193":
 		{
 			"dinoindex": 236,
 			"dinoname": "S-Snow Owl",
@@ -2156,7 +2145,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-195":
+		"DS-194":
 		{
 			"dinoindex": 205,
 			"dinoname": "S-Spino",
@@ -2167,7 +2156,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-196":
+		"DS-195":
 		{
 			"dinoindex": 237,
 			"dinoname": "S-Therizinosaur",
@@ -2178,7 +2167,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-197":
+		"DS-196":
 		{
 			"dinoindex": 238,
 			"dinoname": "S-Thylacoleo",
@@ -2189,7 +2178,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-198":
+		"DS-197":
 		{
 			"dinoindex": 239,
 			"dinoname": "S-Triceratops",
@@ -2200,7 +2189,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-199":
+		"DS-198":
 		{
 			"dinoindex": 218,
 			"dinoname": "S-Unicorn",
@@ -2211,7 +2200,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-200":
+		"DS-199":
 		{
 			"dinoindex": 240,
 			"dinoname": "S-Velonasaur",
@@ -2222,7 +2211,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-201":
+		"DS-200":
 		{
 			"dinoindex": 334,
 			"dinoname": "S-Yutyrannus",
@@ -2233,7 +2222,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-202":
+		"DS-201":
 		{
 			"dinoindex": 51,
 			"dinoname": "Sabertooth",
@@ -2244,7 +2233,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-203":
+		"DS-202":
 		{
 			"dinoindex": 49,
 			"dinoname": "Sarco",
@@ -2255,7 +2244,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-204":
+		"DS-203":
 		{
 			"dinoindex": 279,
 			"dinoname": "Seahorse",
@@ -2266,7 +2255,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-205":
+		"DS-204":
 		{
 			"dinoindex": 0,
 			"dinoname": "Shastasaurus",
@@ -2277,7 +2266,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-206":
+		"DS-205":
 		{
 			"dinoindex": 183,
 			"dinoname": "Shinehorn",
@@ -2288,7 +2277,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-207":
+		"DS-206":
 		{
 			"dinoindex": 156,
 			"dinoname": "Snow Owl",
@@ -2299,7 +2288,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-208":
+		"DS-207":
 		{
 			"dinoindex": 273,
 			"dinoname": "Solwyn",
@@ -2310,7 +2299,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-209":
+		"DS-208":
 		{
 			"dinoindex": 42,
 			"dinoname": "Spino",
@@ -2321,7 +2310,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-210":
+		"DS-209":
 		{
 			"dinoindex": 264,
 			"dinoname": "Spring Drakeling",
@@ -2332,7 +2321,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-211":
+		"DS-210":
 		{
 			"dinoindex": 38,
 			"dinoname": "Stegosaurus",
@@ -2343,7 +2332,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-212":
+		"DS-211":
 		{
 			"dinoindex": 263,
 			"dinoname": "Summer Drakeling",
@@ -2354,7 +2343,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-213":
+		"DS-212":
 		{
 			"dinoindex": 37,
 			"dinoname": "Tapejara",
@@ -2365,7 +2354,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-214":
+		"DS-213":
 		{
 			"dinoindex": 31,
 			"dinoname": "Tek Triceratops",
@@ -2376,7 +2365,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-215":
+		"DS-214":
 		{
 			"dinoindex": 40,
 			"dinoname": "Tek Stegosaurus",
@@ -2387,7 +2376,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-216":
+		"DS-215":
 		{
 			"dinoindex": 55,
 			"dinoname": "Tek Rex",
@@ -2398,7 +2387,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-217":
+		"DS-216":
 		{
 			"dinoindex": 59,
 			"dinoname": "Tek Raptor",
@@ -2409,7 +2398,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-218":
+		"DS-217":
 		{
 			"dinoindex": 62,
 			"dinoname": "Tek Quetzal",
@@ -2420,7 +2409,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-219":
+		"DS-218":
 		{
 			"dinoindex": 74,
 			"dinoname": "Tek Parasaur",
@@ -2431,7 +2420,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-220":
+		"DS-219":
 		{
 			"dinoindex": 106,
 			"dinoname": "Tek Giganotosaurus",
@@ -2442,7 +2431,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-221":
+		"DS-220":
 		{
 			"dinoindex": 36,
 			"dinoname": "Terror Bird",
@@ -2453,7 +2442,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-222":
+		"DS-221":
 		{
 			"dinoindex": 35,
 			"dinoname": "Therizinosaur",
@@ -2464,7 +2453,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-223":
+		"DS-222":
 		{
 			"dinoindex": 6,
 			"dinoname": "Thorny Dragon",
@@ -2475,7 +2464,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-224":
+		"DS-223":
 		{
 			"dinoindex": 34,
 			"dinoname": "Thylacoleo",
@@ -2486,7 +2475,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-225":
+		"DS-224":
 		{
 			"dinoindex": 332,
 			"dinoname": "Tidepup",
@@ -2497,7 +2486,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-226":
+		"DS-225":
 		{
 			"dinoindex": 137,
 			"dinoname": "Titanoboa",
@@ -2508,7 +2497,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-227":
+		"DS-226":
 		{
 			"dinoindex": 29,
 			"dinoname": "Triceratops",
@@ -2519,7 +2508,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-228":
+		"DS-227":
 		{
 			"dinoindex": 28,
 			"dinoname": "Troodon",
@@ -2530,18 +2519,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-229":
-		{
-			"dinoindex": 27,
-			"dinoname": "Tropeognathus",
-			"forpillartag": "Idino_Normal",
-			"allowgendar": false,
-			"allowablestats": "((0, 0),(1, 0),(3, 0),(4, 0),(7, 0),(8, 0),(9, 0))",
-			"statbase": "",
-			"reducepointschoosen": [],
-			"bitmaskbool": 8
-		},
-		"DS-230":
+		"DS-228":
 		{
 			"dinoindex": 295,
 			"dinoname": "Tropical Drakara",
@@ -2552,7 +2530,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-231":
+		"DS-229":
 		{
 			"dinoindex": 24,
 			"dinoname": "Tusoteuthis",
@@ -2563,7 +2541,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-232":
+		"DS-230":
 		{
 			"dinoindex": 298,
 			"dinoname": "Umbra",
@@ -2574,7 +2552,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-233":
+		"DS-231":
 		{
 			"dinoindex": 269,
 			"dinoname": "Veilwyn",
@@ -2585,7 +2563,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-234":
+		"DS-232":
 		{
 			"dinoindex": 154,
 			"dinoname": "Velonasaur",
@@ -2596,7 +2574,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-235":
+		"DS-233":
 		{
 			"dinoindex": 257,
 			"dinoname": "Winterdrachenling",
@@ -2607,7 +2585,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-236":
+		"DS-234":
 		{
 			"dinoindex": 23,
 			"dinoname": "Woolly Rhino",
@@ -2618,7 +2596,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-237":
+		"DS-235":
 		{
 			"dinoindex": 327,
 			"dinoname": "X-Acrocanthosaurus",
@@ -2629,7 +2607,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-238":
+		"DS-236":
 		{
 			"dinoindex": 306,
 			"dinoname": "X-Allosaurus",
@@ -2640,7 +2618,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-239":
+		"DS-237":
 		{
 			"dinoindex": 307,
 			"dinoname": "X-Ankylosaurus",
@@ -2651,7 +2629,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-240":
+		"DS-238":
 		{
 			"dinoindex": 308,
 			"dinoname": "X-Argentavis",
@@ -2662,7 +2640,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-241":
+		"DS-239":
 		{
 			"dinoindex": 329,
 			"dinoname": "X-Archelon",
@@ -2673,7 +2651,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-242":
+		"DS-240":
 		{
 			"dinoindex": 309,
 			"dinoname": "X-Basilosaurus",
@@ -2684,7 +2662,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-243":
+		"DS-241":
 		{
 			"dinoindex": 338,
 			"dinoname": "X-Concavenator",
@@ -2695,7 +2673,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-244":
+		"DS-242":
 		{
 			"dinoindex": 331,
 			"dinoname": "X-Cryolophosaurus",
@@ -2706,7 +2684,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-245":
+		"DS-243":
 		{
 			"dinoindex": 328,
 			"dinoname": "X-Deinosuchus",
@@ -2717,7 +2695,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-246":
+		"DS-244":
 		{
 			"dinoindex": 310,
 			"dinoname": "X-Dunkleosteus",
@@ -2728,7 +2706,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-247":
+		"DS-245":
 		{
 			"dinoindex": 311,
 			"dinoname": "X-Ichthyosaurus",
@@ -2739,7 +2717,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-248":
+		"DS-246":
 		{
 			"dinoindex": 312,
 			"dinoname": "X-Megalodon",
@@ -2750,7 +2728,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-249":
+		"DS-247":
 		{
 			"dinoindex": 313,
 			"dinoname": "X-Mosasaurus",
@@ -2761,7 +2739,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-250":
+		"DS-248":
 		{
 			"dinoindex": 314,
 			"dinoname": "X-Otter",
@@ -2772,7 +2750,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-251":
+		"DS-249":
 		{
 			"dinoindex": 315,
 			"dinoname": "X-Paraceratherium",
@@ -2783,7 +2761,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-252":
+		"DS-250":
 		{
 			"dinoindex": 316,
 			"dinoname": "X-Parasaur",
@@ -2794,7 +2772,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-253":
+		"DS-251":
 		{
 			"dinoindex": 317,
 			"dinoname": "X-Raptor",
@@ -2805,7 +2783,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-254":
+		"DS-252":
 		{
 			"dinoindex": 318,
 			"dinoname": "X-Rex",
@@ -2816,7 +2794,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-255":
+		"DS-253":
 		{
 			"dinoindex": 319,
 			"dinoname": "X-Rock Elemental",
@@ -2827,7 +2805,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-256":
+		"DS-254":
 		{
 			"dinoindex": 320,
 			"dinoname": "X-Sabertooth",
@@ -2838,7 +2816,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-257":
+		"DS-255":
 		{
 			"dinoindex": 321,
 			"dinoname": "X-Sabertooth Salmon",
@@ -2849,7 +2827,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-258":
+		"DS-256":
 		{
 			"dinoindex": 322,
 			"dinoname": "X-Spino",
@@ -2860,7 +2838,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-259":
+		"DS-257":
 		{
 			"dinoindex": 323,
 			"dinoname": "X-Tapejara",
@@ -2871,7 +2849,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-260":
+		"DS-258":
 		{
 			"dinoindex": 324,
 			"dinoname": "X-Triceratops",
@@ -2882,7 +2860,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-261":
+		"DS-259":
 		{
 			"dinoindex": 325,
 			"dinoname": "X-Woolly Rhino",
@@ -2893,7 +2871,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-262":
+		"DS-260":
 		{
 			"dinoindex": 330,
 			"dinoname": "X-Xiphactinus",
@@ -2904,7 +2882,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-263":
+		"DS-261":
 		{
 			"dinoindex": 326,
 			"dinoname": "X-Yutyrannus",
@@ -2915,7 +2893,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-264":
+		"DS-262":
 		{
 			"dinoindex": 266,
 			"dinoname": "Xiphactinus",
@@ -2926,7 +2904,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-265":
+		"DS-263":
 		{
 			"dinoindex": 170,
 			"dinoname": "Yi Ling",
@@ -2937,7 +2915,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-266":
+		"DS-264":
 		{
 			"dinoindex": 22,
 			"dinoname": "Yutyrannus",
@@ -2948,7 +2926,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-267":
+		"DS-265":
 		{
 			"dinoindex": 253,
 			"dinoname": "Zombie Poison Wyvern",
@@ -2959,7 +2937,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-268":
+		"DS-266":
 		{
 			"dinoindex": 254,
 			"dinoname": "Zombie Lightning Wyvern",
@@ -2970,7 +2948,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-269":
+		"DS-267":
 		{
 			"dinoindex": 255,
 			"dinoname": "Zombie Fire Wyvern",
@@ -2981,7 +2959,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-270":
+		"DS-268":
 		{
 			"dinoindex": 349,
 			"dinoname": "S-Titanoscorpius",
@@ -4032,17 +4010,6 @@
 		},
 		"DS-93":
 		{
-			"dinoindex": 92,
-			"dinoname": "Liopleurodon",
-			"forpillartag": "Idino_Advance",
-			"allowgendar": false,
-			"allowablestats": "((0, 0),(1, 0),(4, 0),(7, 0),(8, 0),(9, 0))",
-			"statbase": "",
-			"reducepointschoosen": [],
-			"bitmaskbool": 8
-		},
-		"DS-94":
-		{
 			"dinoindex": 299,
 			"dinoname": "Lumina",
 			"forpillartag": "Idino_Advance",
@@ -4052,7 +4019,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-95":
+		"DS-94":
 		{
 			"dinoindex": 10,
 			"dinoname": "Lymantria",
@@ -4063,7 +4030,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-96":
+		"DS-95":
 		{
 			"dinoindex": 91,
 			"dinoname": "Lystrosaurus",
@@ -4074,7 +4041,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-97":
+		"DS-96":
 		{
 			"dinoindex": 303,
 			"dinoname": "Magmasaur",
@@ -4085,7 +4052,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-98":
+		"DS-97":
 		{
 			"dinoindex": 274,
 			"dinoname": "Malwyn",
@@ -4096,7 +4063,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-99":
+		"DS-98":
 		{
 			"dinoindex": 90,
 			"dinoname": "Mammoth",
@@ -4107,7 +4074,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-100":
+		"DS-99":
 		{
 			"dinoindex": 162,
 			"dinoname": "Managarmr",
@@ -4118,7 +4085,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-101":
+		"DS-100":
 		{
 			"dinoindex": 11,
 			"dinoname": "Mantis",
@@ -4129,7 +4096,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-102":
+		"DS-101":
 		{
 			"dinoindex": 89,
 			"dinoname": "Manta",
@@ -4140,7 +4107,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-103":
+		"DS-102":
 		{
 			"dinoindex": 41,
 			"dinoname": "Megaloceros",
@@ -4151,7 +4118,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-104":
+		"DS-103":
 		{
 			"dinoindex": 84,
 			"dinoname": "Megatherium",
@@ -4162,7 +4129,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-105":
+		"DS-104":
 		{
 			"dinoindex": 85,
 			"dinoname": "Megalosaurus",
@@ -4173,7 +4140,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-106":
+		"DS-105":
 		{
 			"dinoindex": 87,
 			"dinoname": "Megalodon",
@@ -4184,7 +4151,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-107":
+		"DS-106":
 		{
 			"dinoindex": 88,
 			"dinoname": "Megalania",
@@ -4195,7 +4162,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-108":
+		"DS-107":
 		{
 			"dinoindex": 256,
 			"dinoname": "Megaraptor",
@@ -4206,7 +4173,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-109":
+		"DS-108":
 		{
 			"dinoindex": 300,
 			"dinoname": "Megachelon",
@@ -4217,7 +4184,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-110":
+		"DS-109":
 		{
 			"dinoindex": 158,
 			"dinoname": "Mek",
@@ -4228,7 +4195,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-111":
+		"DS-110":
 		{
 			"dinoindex": 82,
 			"dinoname": "Mesopithecus",
@@ -4239,7 +4206,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-112":
+		"DS-111":
 		{
 			"dinoindex": 83,
 			"dinoname": "Microraptor",
@@ -4250,7 +4217,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-113":
+		"DS-112":
 		{
 			"dinoindex": 278,
 			"dinoname": "Minotaur",
@@ -4261,7 +4228,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-114":
+		"DS-113":
 		{
 			"dinoindex": 21,
 			"dinoname": "Morellatops",
@@ -4272,7 +4239,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-115":
+		"DS-114":
 		{
 			"dinoindex": 81,
 			"dinoname": "Mosasaurus",
@@ -4283,7 +4250,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-116":
+		"DS-115":
 		{
 			"dinoindex": 80,
 			"dinoname": "Moschops",
@@ -4294,7 +4261,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-117":
+		"DS-116":
 		{
 			"dinoindex": 261,
 			"dinoname": "Ossidon",
@@ -4305,7 +4272,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-118":
+		"DS-117":
 		{
 			"dinoindex": 79,
 			"dinoname": "Otter",
@@ -4316,7 +4283,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-119":
+		"DS-118":
 		{
 			"dinoindex": 77,
 			"dinoname": "Oviraptor",
@@ -4327,7 +4294,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-120":
+		"DS-119":
 		{
 			"dinoindex": 45,
 			"dinoname": "Ovis",
@@ -4338,7 +4305,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-121":
+		"DS-120":
 		{
 			"dinoindex": 75,
 			"dinoname": "Pachyrhinosaurus",
@@ -4349,7 +4316,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-122":
+		"DS-121":
 		{
 			"dinoindex": 302,
 			"dinoname": "Palaeoctopus",
@@ -4360,7 +4327,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-123":
+		"DS-122":
 		{
 			"dinoindex": 72,
 			"dinoname": "Paraceratherium",
@@ -4371,7 +4338,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-124":
+		"DS-123":
 		{
 			"dinoindex": 73,
 			"dinoname": "Parasaur",
@@ -4382,7 +4349,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-125":
+		"DS-124":
 		{
 			"dinoindex": 304,
 			"dinoname": "Parrot",
@@ -4393,7 +4360,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-126":
+		"DS-125":
 		{
 			"dinoindex": 71,
 			"dinoname": "Pegomastax",
@@ -4404,7 +4371,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-127":
+		"DS-126":
 		{
 			"dinoindex": 70,
 			"dinoname": "Pelagornis",
@@ -4415,7 +4382,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-128":
+		"DS-127":
 		{
 			"dinoindex": 69,
 			"dinoname": "Phiomia",
@@ -4426,7 +4393,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-129":
+		"DS-128":
 		{
 			"dinoindex": 9,
 			"dinoname": "Phoenix",
@@ -4437,7 +4404,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-130":
+		"DS-129":
 		{
 			"dinoindex": 67,
 			"dinoname": "Plesiosaur",
@@ -4448,7 +4415,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-131":
+		"DS-130":
 		{
 			"dinoindex": 203,
 			"dinoname": "Poison Wyvern",
@@ -4459,7 +4426,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-132":
+		"DS-131":
 		{
 			"dinoindex": 66,
 			"dinoname": "Procoptodon",
@@ -4470,7 +4437,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-133":
+		"DS-132":
 		{
 			"dinoindex": 64,
 			"dinoname": "Pteranodon",
@@ -4481,7 +4448,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-134":
+		"DS-133":
 		{
 			"dinoindex": 46,
 			"dinoname": "Pulmonoscorpius",
@@ -4492,7 +4459,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-135":
+		"DS-134":
 		{
 			"dinoindex": 63,
 			"dinoname": "Purlovia",
@@ -4503,7 +4470,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-136":
+		"DS-135":
 		{
 			"dinoindex": 172,
 			"dinoname": "Pyromane",
@@ -4514,7 +4481,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-137":
+		"DS-136":
 		{
 			"dinoindex": 288,
 			"dinoname": "Pyro Drakara",
@@ -4525,7 +4492,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-138":
+		"DS-137":
 		{
 			"dinoindex": 60,
 			"dinoname": "Quetzal",
@@ -4536,7 +4503,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-139":
+		"DS-138":
 		{
 			"dinoindex": 56,
 			"dinoname": "Raptor",
@@ -4547,7 +4514,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-140":
+		"DS-139":
 		{
 			"dinoindex": 188,
 			"dinoname": "Ravager",
@@ -4558,7 +4525,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-141":
+		"DS-140":
 		{
 			"dinoindex": 178,
 			"dinoname": "Reaper King",
@@ -4569,7 +4536,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-142":
+		"DS-141":
 		{
 			"dinoindex": 2,
 			"dinoname": "Rex",
@@ -4580,7 +4547,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-143":
+		"DS-142":
 		{
 			"dinoindex": 52,
 			"dinoname": "Rhyniognatha",
@@ -4591,7 +4558,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-144":
+		"DS-143":
 		{
 			"dinoindex": 8,
 			"dinoname": "Rock Elemental",
@@ -4602,7 +4569,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-145":
+		"DS-144":
 		{
 			"dinoindex": 177,
 			"dinoname": "Rock Drake",
@@ -4613,7 +4580,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-146":
+		"DS-145":
 		{
 			"dinoindex": 179,
 			"dinoname": "Roll Rat",
@@ -4624,7 +4591,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-147":
+		"DS-146":
 		{
 			"dinoindex": 294,
 			"dinoname": "S-Acrocanthosaurus",
@@ -4635,7 +4602,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-148":
+		"DS-147":
 		{
 			"dinoindex": 208,
 			"dinoname": "S-Allosaurus",
@@ -4646,7 +4613,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-149":
+		"DS-148":
 		{
 			"dinoindex": 209,
 			"dinoname": "S-Ankylosaurus",
@@ -4657,7 +4624,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-150":
+		"DS-149":
 		{
 			"dinoindex": 243,
 			"dinoname": "S-Andrewsarchus",
@@ -4668,7 +4635,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-151":
+		"DS-150":
 		{
 			"dinoindex": 289,
 			"dinoname": "S-Argentavis",
@@ -4679,7 +4646,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-152":
+		"DS-151":
 		{
 			"dinoindex": 335,
 			"dinoname": "S-Araneo",
@@ -4690,7 +4657,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-153":
+		"DS-152":
 		{
 			"dinoindex": 210,
 			"dinoname": "S-Basilosaurus",
@@ -4701,7 +4668,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-154":
+		"DS-153":
 		{
 			"dinoindex": 211,
 			"dinoname": "S-Carcharodontosaurus",
@@ -4712,7 +4679,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-155":
+		"DS-154":
 		{
 			"dinoindex": 212,
 			"dinoname": "S-Cat",
@@ -4723,7 +4690,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-156":
+		"DS-155":
 		{
 			"dinoindex": 290,
 			"dinoname": "S-Castoroides",
@@ -4734,7 +4701,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-157":
+		"DS-156":
 		{
 			"dinoindex": 207,
 			"dinoname": "S-Ceratosaurus",
@@ -4745,7 +4712,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-158":
+		"DS-157":
 		{
 			"dinoindex": 213,
 			"dinoname": "S-Daeodon",
@@ -4756,7 +4723,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-159":
+		"DS-158":
 		{
 			"dinoindex": 214,
 			"dinoname": "S-Deinonychus",
@@ -4767,7 +4734,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-160":
+		"DS-159":
 		{
 			"dinoindex": 215,
 			"dinoname": "S-Deinosuchus",
@@ -4778,7 +4745,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-161":
+		"DS-160":
 		{
 			"dinoindex": 242,
 			"dinoname": "S-Desmodus",
@@ -4789,7 +4756,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-162":
+		"DS-161":
 		{
 			"dinoindex": 216,
 			"dinoname": "S-Dire Bear",
@@ -4800,7 +4767,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-163":
+		"DS-162":
 		{
 			"dinoindex": 244,
 			"dinoname": "S-Direwolf",
@@ -4811,7 +4778,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-164":
+		"DS-163":
 		{
 			"dinoindex": 217,
 			"dinoname": "S-Doedicurus",
@@ -4822,7 +4789,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-165":
+		"DS-164":
 		{
 			"dinoindex": 287,
 			"dinoname": "S-Dunkleosteus",
@@ -4833,7 +4800,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-166":
+		"DS-165":
 		{
 			"dinoindex": 219,
 			"dinoname": "S-Fasolasuchus",
@@ -4844,7 +4811,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-167":
+		"DS-166":
 		{
 			"dinoindex": 221,
 			"dinoname": "S-Fire Wyvern",
@@ -4855,7 +4822,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-168":
+		"DS-167":
 		{
 			"dinoindex": 347,
 			"dinoname": "S-Gargantar",
@@ -4866,7 +4833,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-169":
+		"DS-168":
 		{
 			"dinoindex": 348,
 			"dinoname": "S-Giganotosaurus",
@@ -4877,7 +4844,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-170":
+		"DS-169":
 		{
 			"dinoindex": 222,
 			"dinoname": "S-Griffin",
@@ -4888,7 +4855,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-171":
+		"DS-170":
 		{
 			"dinoindex": 223,
 			"dinoname": "S-Ice Wyvern",
@@ -4899,7 +4866,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-172":
+		"DS-171":
 		{
 			"dinoindex": 224,
 			"dinoname": "S-Lightning Wyvern",
@@ -4910,7 +4877,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-173":
+		"DS-172":
 		{
 			"dinoindex": 225,
 			"dinoname": "S-Maeguana",
@@ -4921,7 +4888,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-174":
+		"DS-173":
 		{
 			"dinoindex": 226,
 			"dinoname": "S-Maewing",
@@ -4932,7 +4899,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-175":
+		"DS-174":
 		{
 			"dinoindex": 227,
 			"dinoname": "S-Mantis",
@@ -4943,7 +4910,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-176":
+		"DS-175":
 		{
 			"dinoindex": 284,
 			"dinoname": "S-Managarmr",
@@ -4954,7 +4921,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-177":
+		"DS-176":
 		{
 			"dinoindex": 336,
 			"dinoname": "S-Magmasaur",
@@ -4965,7 +4932,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-178":
+		"DS-177":
 		{
 			"dinoindex": 343,
 			"dinoname": "S-Mammoth",
@@ -4976,7 +4943,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-179":
+		"DS-178":
 		{
 			"dinoindex": 228,
 			"dinoname": "S-Megalosaurus",
@@ -4987,7 +4954,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-180":
+		"DS-179":
 		{
 			"dinoindex": 241,
 			"dinoname": "S-Megaraptor",
@@ -4998,7 +4965,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-181":
+		"DS-180":
 		{
 			"dinoindex": 229,
 			"dinoname": "S-Mosasaurus",
@@ -5009,7 +4976,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-182":
+		"DS-181":
 		{
 			"dinoindex": 283,
 			"dinoname": "S-Ossidon",
@@ -5020,7 +4987,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-183":
+		"DS-182":
 		{
 			"dinoindex": 230,
 			"dinoname": "S-Otter",
@@ -5031,7 +4998,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-184":
+		"DS-183":
 		{
 			"dinoindex": 231,
 			"dinoname": "S-Plesiosaur",
@@ -5042,7 +5009,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-185":
+		"DS-184":
 		{
 			"dinoindex": 232,
 			"dinoname": "S-Poison Wyvern",
@@ -5053,7 +5020,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-186":
+		"DS-185":
 		{
 			"dinoindex": 206,
 			"dinoname": "S-Rex",
@@ -5064,7 +5031,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-187":
+		"DS-186":
 		{
 			"dinoindex": 233,
 			"dinoname": "S-Reaper King",
@@ -5075,7 +5042,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-188":
+		"DS-187":
 		{
 			"dinoindex": 204,
 			"dinoname": "S-Rhyniognatha",
@@ -5086,7 +5053,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-189":
+		"DS-188":
 		{
 			"dinoindex": 234,
 			"dinoname": "S-Rock Drake",
@@ -5097,7 +5064,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-190":
+		"DS-189":
 		{
 			"dinoindex": 235,
 			"dinoname": "S-Shinehorn",
@@ -5108,7 +5075,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-191":
+		"DS-190":
 		{
 			"dinoindex": 236,
 			"dinoname": "S-Snow Owl",
@@ -5119,7 +5086,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-192":
+		"DS-191":
 		{
 			"dinoindex": 205,
 			"dinoname": "S-Spino",
@@ -5130,7 +5097,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-193":
+		"DS-192":
 		{
 			"dinoindex": 237,
 			"dinoname": "S-Therizinosaur",
@@ -5141,7 +5108,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-194":
+		"DS-193":
 		{
 			"dinoindex": 238,
 			"dinoname": "S-Thylacoleo",
@@ -5152,7 +5119,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-195":
+		"DS-194":
 		{
 			"dinoindex": 239,
 			"dinoname": "S-Triceratops",
@@ -5163,7 +5130,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-196":
+		"DS-195":
 		{
 			"dinoindex": 218,
 			"dinoname": "S-Unicorn",
@@ -5174,7 +5141,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-197":
+		"DS-196":
 		{
 			"dinoindex": 240,
 			"dinoname": "S-Velonasaur",
@@ -5185,7 +5152,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-198":
+		"DS-197":
 		{
 			"dinoindex": 334,
 			"dinoname": "S-Yutyrannus",
@@ -5196,7 +5163,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-199":
+		"DS-198":
 		{
 			"dinoindex": 51,
 			"dinoname": "Sabertooth",
@@ -5207,7 +5174,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-200":
+		"DS-199":
 		{
 			"dinoindex": 49,
 			"dinoname": "Sarco",
@@ -5218,7 +5185,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-201":
+		"DS-200":
 		{
 			"dinoindex": 279,
 			"dinoname": "Seahorse",
@@ -5229,7 +5196,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-202":
+		"DS-201":
 		{
 			"dinoindex": 0,
 			"dinoname": "Shastasaurus",
@@ -5240,7 +5207,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-203":
+		"DS-202":
 		{
 			"dinoindex": 183,
 			"dinoname": "Shinehorn",
@@ -5251,7 +5218,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-204":
+		"DS-203":
 		{
 			"dinoindex": 156,
 			"dinoname": "Snow Owl",
@@ -5262,7 +5229,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-205":
+		"DS-204":
 		{
 			"dinoindex": 273,
 			"dinoname": "Solwyn",
@@ -5273,7 +5240,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-206":
+		"DS-205":
 		{
 			"dinoindex": 42,
 			"dinoname": "Spino",
@@ -5284,7 +5251,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-207":
+		"DS-206":
 		{
 			"dinoindex": 264,
 			"dinoname": "Spring Drakeling",
@@ -5295,7 +5262,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-208":
+		"DS-207":
 		{
 			"dinoindex": 38,
 			"dinoname": "Stegosaurus",
@@ -5306,7 +5273,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-209":
+		"DS-208":
 		{
 			"dinoindex": 263,
 			"dinoname": "Summer Drakeling",
@@ -5317,7 +5284,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-210":
+		"DS-209":
 		{
 			"dinoindex": 37,
 			"dinoname": "Tapejara",
@@ -5328,7 +5295,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-211":
+		"DS-210":
 		{
 			"dinoindex": 31,
 			"dinoname": "Tek Triceratops",
@@ -5339,7 +5306,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-212":
+		"DS-211":
 		{
 			"dinoindex": 40,
 			"dinoname": "Tek Stegosaurus",
@@ -5350,7 +5317,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-213":
+		"DS-212":
 		{
 			"dinoindex": 55,
 			"dinoname": "Tek Rex",
@@ -5361,7 +5328,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-214":
+		"DS-213":
 		{
 			"dinoindex": 59,
 			"dinoname": "Tek Raptor",
@@ -5372,7 +5339,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-215":
+		"DS-214":
 		{
 			"dinoindex": 62,
 			"dinoname": "Tek Quetzal",
@@ -5383,7 +5350,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-216":
+		"DS-215":
 		{
 			"dinoindex": 74,
 			"dinoname": "Tek Parasaur",
@@ -5394,7 +5361,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-217":
+		"DS-216":
 		{
 			"dinoindex": 106,
 			"dinoname": "Tek Giganotosaurus",
@@ -5405,7 +5372,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-218":
+		"DS-217":
 		{
 			"dinoindex": 36,
 			"dinoname": "Terror Bird",
@@ -5416,7 +5383,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-219":
+		"DS-218":
 		{
 			"dinoindex": 35,
 			"dinoname": "Therizinosaur",
@@ -5427,7 +5394,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-220":
+		"DS-219":
 		{
 			"dinoindex": 6,
 			"dinoname": "Thorny Dragon",
@@ -5438,7 +5405,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-221":
+		"DS-220":
 		{
 			"dinoindex": 34,
 			"dinoname": "Thylacoleo",
@@ -5449,7 +5416,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-222":
+		"DS-221":
 		{
 			"dinoindex": 332,
 			"dinoname": "Tidepup",
@@ -5460,7 +5427,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-223":
+		"DS-222":
 		{
 			"dinoindex": 137,
 			"dinoname": "Titanoboa",
@@ -5471,7 +5438,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-224":
+		"DS-223":
 		{
 			"dinoindex": 29,
 			"dinoname": "Triceratops",
@@ -5482,7 +5449,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-225":
+		"DS-224":
 		{
 			"dinoindex": 28,
 			"dinoname": "Troodon",
@@ -5493,18 +5460,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-226":
-		{
-			"dinoindex": 27,
-			"dinoname": "Tropeognathus",
-			"forpillartag": "Idino_Advance",
-			"allowgendar": false,
-			"allowablestats": "((0, 0),(1, 0),(3, 0),(4, 0),(7, 0),(8, 0),(9, 0))",
-			"statbase": "",
-			"reducepointschoosen": [],
-			"bitmaskbool": 8
-		},
-		"DS-227":
+		"DS-225":
 		{
 			"dinoindex": 295,
 			"dinoname": "Tropical Drakara",
@@ -5515,7 +5471,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-228":
+		"DS-226":
 		{
 			"dinoindex": 24,
 			"dinoname": "Tusoteuthis",
@@ -5526,7 +5482,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-229":
+		"DS-227":
 		{
 			"dinoindex": 298,
 			"dinoname": "Umbra",
@@ -5537,7 +5493,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-230":
+		"DS-228":
 		{
 			"dinoindex": 269,
 			"dinoname": "Veilwyn",
@@ -5548,7 +5504,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-231":
+		"DS-229":
 		{
 			"dinoindex": 154,
 			"dinoname": "Velonasaur",
@@ -5559,7 +5515,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-232":
+		"DS-230":
 		{
 			"dinoindex": 257,
 			"dinoname": "Winterdrachenling",
@@ -5570,7 +5526,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-233":
+		"DS-231":
 		{
 			"dinoindex": 23,
 			"dinoname": "Woolly Rhino",
@@ -5581,7 +5537,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-234":
+		"DS-232":
 		{
 			"dinoindex": 327,
 			"dinoname": "X-Acrocanthosaurus",
@@ -5592,7 +5548,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-235":
+		"DS-233":
 		{
 			"dinoindex": 306,
 			"dinoname": "X-Allosaurus",
@@ -5603,7 +5559,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-236":
+		"DS-234":
 		{
 			"dinoindex": 307,
 			"dinoname": "X-Ankylosaurus",
@@ -5614,7 +5570,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-237":
+		"DS-235":
 		{
 			"dinoindex": 308,
 			"dinoname": "X-Argentavis",
@@ -5625,7 +5581,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-238":
+		"DS-236":
 		{
 			"dinoindex": 329,
 			"dinoname": "X-Archelon",
@@ -5636,7 +5592,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-239":
+		"DS-237":
 		{
 			"dinoindex": 309,
 			"dinoname": "X-Basilosaurus",
@@ -5647,7 +5603,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-240":
+		"DS-238":
 		{
 			"dinoindex": 338,
 			"dinoname": "X-Concavenator",
@@ -5658,7 +5614,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-241":
+		"DS-239":
 		{
 			"dinoindex": 331,
 			"dinoname": "X-Cryolophosaurus",
@@ -5669,7 +5625,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-242":
+		"DS-240":
 		{
 			"dinoindex": 328,
 			"dinoname": "X-Deinosuchus",
@@ -5680,7 +5636,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-243":
+		"DS-241":
 		{
 			"dinoindex": 310,
 			"dinoname": "X-Dunkleosteus",
@@ -5691,7 +5647,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-244":
+		"DS-242":
 		{
 			"dinoindex": 311,
 			"dinoname": "X-Ichthyosaurus",
@@ -5702,7 +5658,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-245":
+		"DS-243":
 		{
 			"dinoindex": 312,
 			"dinoname": "X-Megalodon",
@@ -5713,7 +5669,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-246":
+		"DS-244":
 		{
 			"dinoindex": 313,
 			"dinoname": "X-Mosasaurus",
@@ -5724,7 +5680,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-247":
+		"DS-245":
 		{
 			"dinoindex": 314,
 			"dinoname": "X-Otter",
@@ -5735,7 +5691,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-248":
+		"DS-246":
 		{
 			"dinoindex": 315,
 			"dinoname": "X-Paraceratherium",
@@ -5746,7 +5702,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-249":
+		"DS-247":
 		{
 			"dinoindex": 316,
 			"dinoname": "X-Parasaur",
@@ -5757,7 +5713,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-250":
+		"DS-248":
 		{
 			"dinoindex": 317,
 			"dinoname": "X-Raptor",
@@ -5768,7 +5724,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-251":
+		"DS-249":
 		{
 			"dinoindex": 318,
 			"dinoname": "X-Rex",
@@ -5779,7 +5735,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-252":
+		"DS-250":
 		{
 			"dinoindex": 319,
 			"dinoname": "X-Rock Elemental",
@@ -5790,7 +5746,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-253":
+		"DS-251":
 		{
 			"dinoindex": 320,
 			"dinoname": "X-Sabertooth",
@@ -5801,7 +5757,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-254":
+		"DS-252":
 		{
 			"dinoindex": 322,
 			"dinoname": "X-Spino",
@@ -5812,7 +5768,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-255":
+		"DS-253":
 		{
 			"dinoindex": 323,
 			"dinoname": "X-Tapejara",
@@ -5823,7 +5779,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-256":
+		"DS-254":
 		{
 			"dinoindex": 324,
 			"dinoname": "X-Triceratops",
@@ -5834,7 +5790,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-257":
+		"DS-255":
 		{
 			"dinoindex": 325,
 			"dinoname": "X-Woolly Rhino",
@@ -5845,7 +5801,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-258":
+		"DS-256":
 		{
 			"dinoindex": 330,
 			"dinoname": "X-Xiphactinus",
@@ -5856,7 +5812,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-259":
+		"DS-257":
 		{
 			"dinoindex": 326,
 			"dinoname": "X-Yutyrannus",
@@ -5867,7 +5823,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-260":
+		"DS-258":
 		{
 			"dinoindex": 266,
 			"dinoname": "Xiphactinus",
@@ -5878,7 +5834,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-261":
+		"DS-259":
 		{
 			"dinoindex": 170,
 			"dinoname": "Yi Ling",
@@ -5889,7 +5845,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-262":
+		"DS-260":
 		{
 			"dinoindex": 22,
 			"dinoname": "Yutyrannus",
@@ -5900,7 +5856,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-263":
+		"DS-261":
 		{
 			"dinoindex": 253,
 			"dinoname": "Zombie Poison Wyvern",
@@ -5911,7 +5867,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-264":
+		"DS-262":
 		{
 			"dinoindex": 254,
 			"dinoname": "Zombie Lightning Wyvern",
@@ -5922,7 +5878,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-265":
+		"DS-263":
 		{
 			"dinoindex": 255,
 			"dinoname": "Zombie Fire Wyvern",
@@ -5933,7 +5889,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-266":
+		"DS-264":
 		{
 			"dinoindex": 349,
 			"dinoname": "S-Titanoscorpius",
@@ -7168,17 +7124,6 @@
 		},
 		"DS-109":
 		{
-			"dinoindex": 92,
-			"dinoname": "Liopleurodon",
-			"forpillartag": "Idino_Wild",
-			"allowgendar": false,
-			"allowablestats": "((0, 0),(1, 0),(4, 0),(7, 0),(8, 0),(9, 0))",
-			"statbase": "",
-			"reducepointschoosen": [],
-			"bitmaskbool": 8
-		},
-		"DS-110":
-		{
 			"dinoindex": 299,
 			"dinoname": "Lumina",
 			"forpillartag": "Idino_Wild",
@@ -7188,7 +7133,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-111":
+		"DS-110":
 		{
 			"dinoindex": 10,
 			"dinoname": "Lymantria",
@@ -7199,7 +7144,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-112":
+		"DS-111":
 		{
 			"dinoindex": 91,
 			"dinoname": "Lystrosaurus",
@@ -7210,7 +7155,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-113":
+		"DS-112":
 		{
 			"dinoindex": 303,
 			"dinoname": "Magmasaur",
@@ -7223,7 +7168,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-114":
+		"DS-113":
 		{
 			"dinoindex": 274,
 			"dinoname": "Malwyn",
@@ -7234,7 +7179,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-115":
+		"DS-114":
 		{
 			"dinoindex": 90,
 			"dinoname": "Mammoth",
@@ -7245,7 +7190,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-116":
+		"DS-115":
 		{
 			"dinoindex": 162,
 			"dinoname": "Managarmr",
@@ -7256,7 +7201,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-117":
+		"DS-116":
 		{
 			"dinoindex": 11,
 			"dinoname": "Mantis",
@@ -7267,7 +7212,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-118":
+		"DS-117":
 		{
 			"dinoindex": 89,
 			"dinoname": "Manta",
@@ -7278,7 +7223,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-119":
+		"DS-118":
 		{
 			"dinoindex": 41,
 			"dinoname": "Megaloceros",
@@ -7289,7 +7234,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-120":
+		"DS-119":
 		{
 			"dinoindex": 84,
 			"dinoname": "Megatherium",
@@ -7300,7 +7245,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-121":
+		"DS-120":
 		{
 			"dinoindex": 85,
 			"dinoname": "Megalosaurus",
@@ -7311,7 +7256,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-122":
+		"DS-121":
 		{
 			"dinoindex": 87,
 			"dinoname": "Megalodon",
@@ -7322,7 +7267,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-123":
+		"DS-122":
 		{
 			"dinoindex": 88,
 			"dinoname": "Megalania",
@@ -7333,7 +7278,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-124":
+		"DS-123":
 		{
 			"dinoindex": 256,
 			"dinoname": "Megaraptor",
@@ -7344,7 +7289,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-125":
+		"DS-124":
 		{
 			"dinoindex": 300,
 			"dinoname": "Megachelon",
@@ -7355,7 +7300,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-126":
+		"DS-125":
 		{
 			"dinoindex": 82,
 			"dinoname": "Mesopithecus",
@@ -7366,7 +7311,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-127":
+		"DS-126":
 		{
 			"dinoindex": 83,
 			"dinoname": "Microraptor",
@@ -7377,7 +7322,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-128":
+		"DS-127":
 		{
 			"dinoindex": 278,
 			"dinoname": "Minotaur",
@@ -7388,7 +7333,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-129":
+		"DS-128":
 		{
 			"dinoindex": 21,
 			"dinoname": "Morellatops",
@@ -7399,7 +7344,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-130":
+		"DS-129":
 		{
 			"dinoindex": 81,
 			"dinoname": "Mosasaurus",
@@ -7410,7 +7355,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-131":
+		"DS-130":
 		{
 			"dinoindex": 80,
 			"dinoname": "Moschops",
@@ -7421,7 +7366,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-132":
+		"DS-131":
 		{
 			"dinoindex": 261,
 			"dinoname": "Ossidon",
@@ -7432,7 +7377,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-133":
+		"DS-132":
 		{
 			"dinoindex": 79,
 			"dinoname": "Otter",
@@ -7443,7 +7388,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-134":
+		"DS-133":
 		{
 			"dinoindex": 77,
 			"dinoname": "Oviraptor",
@@ -7454,7 +7399,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-135":
+		"DS-134":
 		{
 			"dinoindex": 45,
 			"dinoname": "Ovis",
@@ -7465,7 +7410,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-136":
+		"DS-135":
 		{
 			"dinoindex": 75,
 			"dinoname": "Pachyrhinosaurus",
@@ -7476,7 +7421,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-137":
+		"DS-136":
 		{
 			"dinoindex": 302,
 			"dinoname": "Palaeoctopus",
@@ -7487,7 +7432,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-138":
+		"DS-137":
 		{
 			"dinoindex": 72,
 			"dinoname": "Paraceratherium",
@@ -7498,7 +7443,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-139":
+		"DS-138":
 		{
 			"dinoindex": 73,
 			"dinoname": "Parasaur",
@@ -7509,7 +7454,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-140":
+		"DS-139":
 		{
 			"dinoindex": 304,
 			"dinoname": "Parrot",
@@ -7520,7 +7465,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-141":
+		"DS-140":
 		{
 			"dinoindex": 71,
 			"dinoname": "Pegomastax",
@@ -7531,7 +7476,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-142":
+		"DS-141":
 		{
 			"dinoindex": 70,
 			"dinoname": "Pelagornis",
@@ -7542,7 +7487,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-143":
+		"DS-142":
 		{
 			"dinoindex": 69,
 			"dinoname": "Phiomia",
@@ -7553,7 +7498,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-144":
+		"DS-143":
 		{
 			"dinoindex": 9,
 			"dinoname": "Phoenix",
@@ -7564,7 +7509,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-145":
+		"DS-144":
 		{
 			"dinoindex": 68,
 			"dinoname": "Piranha",
@@ -7575,7 +7520,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-146":
+		"DS-145":
 		{
 			"dinoindex": 67,
 			"dinoname": "Plesiosaur",
@@ -7586,7 +7531,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-147":
+		"DS-146":
 		{
 			"dinoindex": 203,
 			"dinoname": "Poison Wyvern",
@@ -7599,7 +7544,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-148":
+		"DS-147":
 		{
 			"dinoindex": 66,
 			"dinoname": "Procoptodon",
@@ -7610,7 +7555,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-149":
+		"DS-148":
 		{
 			"dinoindex": 64,
 			"dinoname": "Pteranodon",
@@ -7621,7 +7566,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-150":
+		"DS-149":
 		{
 			"dinoindex": 46,
 			"dinoname": "Pulmonoscorpius",
@@ -7632,7 +7577,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-151":
+		"DS-150":
 		{
 			"dinoindex": 63,
 			"dinoname": "Purlovia",
@@ -7643,7 +7588,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-152":
+		"DS-151":
 		{
 			"dinoindex": 172,
 			"dinoname": "Pyromane",
@@ -7654,7 +7599,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-153":
+		"DS-152":
 		{
 			"dinoindex": 288,
 			"dinoname": "Pyro Drakara",
@@ -7665,7 +7610,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-154":
+		"DS-153":
 		{
 			"dinoindex": 60,
 			"dinoname": "Quetzal",
@@ -7676,7 +7621,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-155":
+		"DS-154":
 		{
 			"dinoindex": 56,
 			"dinoname": "Raptor",
@@ -7687,7 +7632,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-156":
+		"DS-155":
 		{
 			"dinoindex": 188,
 			"dinoname": "Ravager",
@@ -7698,7 +7643,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-157":
+		"DS-156":
 		{
 			"dinoindex": 297,
 			"dinoname": "Reaper Queen",
@@ -7709,7 +7654,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-158":
+		"DS-157":
 		{
 			"dinoindex": 2,
 			"dinoname": "Rex",
@@ -7720,7 +7665,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-159":
+		"DS-158":
 		{
 			"dinoindex": 52,
 			"dinoname": "Rhyniognatha",
@@ -7731,7 +7676,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-160":
+		"DS-159":
 		{
 			"dinoindex": 8,
 			"dinoname": "Rock Elemental",
@@ -7742,7 +7687,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 0
 		},
-		"DS-161":
+		"DS-160":
 		{
 			"dinoindex": 177,
 			"dinoname": "Rock Drake",
@@ -7755,7 +7700,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-162":
+		"DS-161":
 		{
 			"dinoindex": 179,
 			"dinoname": "Roll Rat",
@@ -7766,7 +7711,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-163":
+		"DS-162":
 		{
 			"dinoindex": 294,
 			"dinoname": "S-Acrocanthosaurus",
@@ -7777,7 +7722,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-164":
+		"DS-163":
 		{
 			"dinoindex": 208,
 			"dinoname": "S-Allosaurus",
@@ -7788,7 +7733,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-165":
+		"DS-164":
 		{
 			"dinoindex": 209,
 			"dinoname": "S-Ankylosaurus",
@@ -7799,7 +7744,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-166":
+		"DS-165":
 		{
 			"dinoindex": 243,
 			"dinoname": "S-Andrewsarchus",
@@ -7810,7 +7755,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-167":
+		"DS-166":
 		{
 			"dinoindex": 289,
 			"dinoname": "S-Argentavis",
@@ -7821,7 +7766,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-168":
+		"DS-167":
 		{
 			"dinoindex": 335,
 			"dinoname": "S-Araneo",
@@ -7832,7 +7777,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-169":
+		"DS-168":
 		{
 			"dinoindex": 210,
 			"dinoname": "S-Basilosaurus",
@@ -7843,7 +7788,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-170":
+		"DS-169":
 		{
 			"dinoindex": 211,
 			"dinoname": "S-Carcharodontosaurus",
@@ -7854,7 +7799,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-171":
+		"DS-170":
 		{
 			"dinoindex": 212,
 			"dinoname": "S-Cat",
@@ -7865,7 +7810,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-172":
+		"DS-171":
 		{
 			"dinoindex": 290,
 			"dinoname": "S-Castoroides",
@@ -7876,7 +7821,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-173":
+		"DS-172":
 		{
 			"dinoindex": 207,
 			"dinoname": "S-Ceratosaurus",
@@ -7887,7 +7832,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-174":
+		"DS-173":
 		{
 			"dinoindex": 213,
 			"dinoname": "S-Daeodon",
@@ -7898,7 +7843,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-175":
+		"DS-174":
 		{
 			"dinoindex": 214,
 			"dinoname": "S-Deinonychus",
@@ -7909,7 +7854,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-176":
+		"DS-175":
 		{
 			"dinoindex": 215,
 			"dinoname": "S-Deinosuchus",
@@ -7920,7 +7865,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-177":
+		"DS-176":
 		{
 			"dinoindex": 242,
 			"dinoname": "S-Desmodus",
@@ -7931,7 +7876,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-178":
+		"DS-177":
 		{
 			"dinoindex": 216,
 			"dinoname": "S-Dire Bear",
@@ -7942,7 +7887,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-179":
+		"DS-178":
 		{
 			"dinoindex": 244,
 			"dinoname": "S-Direwolf",
@@ -7953,7 +7898,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-180":
+		"DS-179":
 		{
 			"dinoindex": 217,
 			"dinoname": "S-Doedicurus",
@@ -7964,7 +7909,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-181":
+		"DS-180":
 		{
 			"dinoindex": 287,
 			"dinoname": "S-Dunkleosteus",
@@ -7975,7 +7920,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-182":
+		"DS-181":
 		{
 			"dinoindex": 219,
 			"dinoname": "S-Fasolasuchus",
@@ -7986,7 +7931,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-183":
+		"DS-182":
 		{
 			"dinoindex": 221,
 			"dinoname": "S-Fire Wyvern",
@@ -7999,7 +7944,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-184":
+		"DS-183":
 		{
 			"dinoindex": 347,
 			"dinoname": "S-Gargantar",
@@ -8010,7 +7955,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-185":
+		"DS-184":
 		{
 			"dinoindex": 348,
 			"dinoname": "S-Giganotosaurus",
@@ -8021,7 +7966,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-186":
+		"DS-185":
 		{
 			"dinoindex": 222,
 			"dinoname": "S-Griffin",
@@ -8032,7 +7977,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-187":
+		"DS-186":
 		{
 			"dinoindex": 223,
 			"dinoname": "S-Ice Wyvern",
@@ -8045,7 +7990,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-188":
+		"DS-187":
 		{
 			"dinoindex": 224,
 			"dinoname": "S-Lightning Wyvern",
@@ -8058,7 +8003,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-189":
+		"DS-188":
 		{
 			"dinoindex": 225,
 			"dinoname": "S-Maeguana",
@@ -8069,7 +8014,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-190":
+		"DS-189":
 		{
 			"dinoindex": 226,
 			"dinoname": "S-Maewing",
@@ -8080,7 +8025,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-191":
+		"DS-190":
 		{
 			"dinoindex": 227,
 			"dinoname": "S-Mantis",
@@ -8091,7 +8036,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-192":
+		"DS-191":
 		{
 			"dinoindex": 284,
 			"dinoname": "S-Managarmr",
@@ -8102,7 +8047,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-193":
+		"DS-192":
 		{
 			"dinoindex": 336,
 			"dinoname": "S-Magmasaur",
@@ -8113,7 +8058,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-194":
+		"DS-193":
 		{
 			"dinoindex": 343,
 			"dinoname": "S-Mammoth",
@@ -8124,7 +8069,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-195":
+		"DS-194":
 		{
 			"dinoindex": 228,
 			"dinoname": "S-Megalosaurus",
@@ -8135,7 +8080,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-196":
+		"DS-195":
 		{
 			"dinoindex": 241,
 			"dinoname": "S-Megaraptor",
@@ -8146,7 +8091,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-197":
+		"DS-196":
 		{
 			"dinoindex": 229,
 			"dinoname": "S-Mosasaurus",
@@ -8157,7 +8102,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-198":
+		"DS-197":
 		{
 			"dinoindex": 283,
 			"dinoname": "S-Ossidon",
@@ -8168,7 +8113,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-199":
+		"DS-198":
 		{
 			"dinoindex": 230,
 			"dinoname": "S-Otter",
@@ -8179,7 +8124,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-200":
+		"DS-199":
 		{
 			"dinoindex": 231,
 			"dinoname": "S-Plesiosaur",
@@ -8190,7 +8135,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-201":
+		"DS-200":
 		{
 			"dinoindex": 232,
 			"dinoname": "S-Poison Wyvern",
@@ -8203,7 +8148,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-202":
+		"DS-201":
 		{
 			"dinoindex": 206,
 			"dinoname": "S-Rex",
@@ -8214,7 +8159,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-203":
+		"DS-202":
 		{
 			"dinoindex": 268,
 			"dinoname": "S-Reaper Queen",
@@ -8225,7 +8170,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-204":
+		"DS-203":
 		{
 			"dinoindex": 204,
 			"dinoname": "S-Rhyniognatha",
@@ -8236,7 +8181,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-205":
+		"DS-204":
 		{
 			"dinoindex": 234,
 			"dinoname": "S-Rock Drake",
@@ -8249,7 +8194,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-206":
+		"DS-205":
 		{
 			"dinoindex": 235,
 			"dinoname": "S-Shinehorn",
@@ -8260,7 +8205,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-207":
+		"DS-206":
 		{
 			"dinoindex": 236,
 			"dinoname": "S-Snow Owl",
@@ -8271,7 +8216,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-208":
+		"DS-207":
 		{
 			"dinoindex": 205,
 			"dinoname": "S-Spino",
@@ -8282,7 +8227,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-209":
+		"DS-208":
 		{
 			"dinoindex": 237,
 			"dinoname": "S-Therizinosaur",
@@ -8293,7 +8238,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-210":
+		"DS-209":
 		{
 			"dinoindex": 238,
 			"dinoname": "S-Thylacoleo",
@@ -8304,7 +8249,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-211":
+		"DS-210":
 		{
 			"dinoindex": 239,
 			"dinoname": "S-Triceratops",
@@ -8315,7 +8260,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-212":
+		"DS-211":
 		{
 			"dinoindex": 218,
 			"dinoname": "S-Unicorn",
@@ -8326,7 +8271,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-213":
+		"DS-212":
 		{
 			"dinoindex": 240,
 			"dinoname": "S-Velonasaur",
@@ -8337,7 +8282,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-214":
+		"DS-213":
 		{
 			"dinoindex": 334,
 			"dinoname": "S-Yutyrannus",
@@ -8348,7 +8293,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-215":
+		"DS-214":
 		{
 			"dinoindex": 51,
 			"dinoname": "Sabertooth",
@@ -8359,7 +8304,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-216":
+		"DS-215":
 		{
 			"dinoindex": 49,
 			"dinoname": "Sarco",
@@ -8370,7 +8315,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-217":
+		"DS-216":
 		{
 			"dinoindex": 279,
 			"dinoname": "Seahorse",
@@ -8381,7 +8326,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-218":
+		"DS-217":
 		{
 			"dinoindex": 0,
 			"dinoname": "Shastasaurus",
@@ -8392,7 +8337,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-219":
+		"DS-218":
 		{
 			"dinoindex": 183,
 			"dinoname": "Shinehorn",
@@ -8403,7 +8348,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-220":
+		"DS-219":
 		{
 			"dinoindex": 156,
 			"dinoname": "Snow Owl",
@@ -8414,7 +8359,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-221":
+		"DS-220":
 		{
 			"dinoindex": 273,
 			"dinoname": "Solwyn",
@@ -8425,7 +8370,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-222":
+		"DS-221":
 		{
 			"dinoindex": 42,
 			"dinoname": "Spino",
@@ -8436,7 +8381,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-223":
+		"DS-222":
 		{
 			"dinoindex": 264,
 			"dinoname": "Spring Drakeling",
@@ -8447,7 +8392,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-224":
+		"DS-223":
 		{
 			"dinoindex": 38,
 			"dinoname": "Stegosaurus",
@@ -8458,7 +8403,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-225":
+		"DS-224":
 		{
 			"dinoindex": 263,
 			"dinoname": "Summer Drakeling",
@@ -8469,7 +8414,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-226":
+		"DS-225":
 		{
 			"dinoindex": 37,
 			"dinoname": "Tapejara",
@@ -8480,7 +8425,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-227":
+		"DS-226":
 		{
 			"dinoindex": 31,
 			"dinoname": "Tek Triceratops",
@@ -8493,7 +8438,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-228":
+		"DS-227":
 		{
 			"dinoindex": 40,
 			"dinoname": "Tek Stegosaurus",
@@ -8506,7 +8451,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-229":
+		"DS-228":
 		{
 			"dinoindex": 55,
 			"dinoname": "Tek Rex",
@@ -8519,7 +8464,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-230":
+		"DS-229":
 		{
 			"dinoindex": 59,
 			"dinoname": "Tek Raptor",
@@ -8532,7 +8477,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-231":
+		"DS-230":
 		{
 			"dinoindex": 62,
 			"dinoname": "Tek Quetzal",
@@ -8545,7 +8490,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-232":
+		"DS-231":
 		{
 			"dinoindex": 74,
 			"dinoname": "Tek Parasaur",
@@ -8558,7 +8503,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-233":
+		"DS-232":
 		{
 			"dinoindex": 106,
 			"dinoname": "Tek Giganotosaurus",
@@ -8571,7 +8516,7 @@
 			],
 			"bitmaskbool": 0
 		},
-		"DS-234":
+		"DS-233":
 		{
 			"dinoindex": 36,
 			"dinoname": "Terror Bird",
@@ -8582,7 +8527,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-235":
+		"DS-234":
 		{
 			"dinoindex": 35,
 			"dinoname": "Therizinosaur",
@@ -8593,7 +8538,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-236":
+		"DS-235":
 		{
 			"dinoindex": 6,
 			"dinoname": "Thorny Dragon",
@@ -8604,7 +8549,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-237":
+		"DS-236":
 		{
 			"dinoindex": 34,
 			"dinoname": "Thylacoleo",
@@ -8615,7 +8560,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-238":
+		"DS-237":
 		{
 			"dinoindex": 332,
 			"dinoname": "Tidepup",
@@ -8626,7 +8571,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-239":
+		"DS-238":
 		{
 			"dinoindex": 137,
 			"dinoname": "Titanoboa",
@@ -8637,7 +8582,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-240":
+		"DS-239":
 		{
 			"dinoindex": 29,
 			"dinoname": "Triceratops",
@@ -8648,7 +8593,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-241":
+		"DS-240":
 		{
 			"dinoindex": 28,
 			"dinoname": "Troodon",
@@ -8659,7 +8604,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-242":
+		"DS-241":
 		{
 			"dinoindex": 295,
 			"dinoname": "Tropical Drakara",
@@ -8670,7 +8615,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-243":
+		"DS-242":
 		{
 			"dinoindex": 24,
 			"dinoname": "Tusoteuthis",
@@ -8681,7 +8626,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-244":
+		"DS-243":
 		{
 			"dinoindex": 298,
 			"dinoname": "Umbra",
@@ -8692,7 +8637,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-245":
+		"DS-244":
 		{
 			"dinoindex": 269,
 			"dinoname": "Veilwyn",
@@ -8703,7 +8648,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-246":
+		"DS-245":
 		{
 			"dinoindex": 154,
 			"dinoname": "Velonasaur",
@@ -8714,7 +8659,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-247":
+		"DS-246":
 		{
 			"dinoindex": 5,
 			"dinoname": "Vulture",
@@ -8725,7 +8670,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-248":
+		"DS-247":
 		{
 			"dinoindex": 257,
 			"dinoname": "Winterdrachenling",
@@ -8736,7 +8681,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-249":
+		"DS-248":
 		{
 			"dinoindex": 23,
 			"dinoname": "Woolly Rhino",
@@ -8747,7 +8692,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-250":
+		"DS-249":
 		{
 			"dinoindex": 327,
 			"dinoname": "X-Acrocanthosaurus",
@@ -8758,7 +8703,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-251":
+		"DS-250":
 		{
 			"dinoindex": 306,
 			"dinoname": "X-Allosaurus",
@@ -8769,7 +8714,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-252":
+		"DS-251":
 		{
 			"dinoindex": 307,
 			"dinoname": "X-Ankylosaurus",
@@ -8780,7 +8725,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-253":
+		"DS-252":
 		{
 			"dinoindex": 308,
 			"dinoname": "X-Argentavis",
@@ -8791,7 +8736,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-254":
+		"DS-253":
 		{
 			"dinoindex": 329,
 			"dinoname": "X-Archelon",
@@ -8802,7 +8747,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-255":
+		"DS-254":
 		{
 			"dinoindex": 309,
 			"dinoname": "X-Basilosaurus",
@@ -8813,7 +8758,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-256":
+		"DS-255":
 		{
 			"dinoindex": 338,
 			"dinoname": "X-Concavenator",
@@ -8824,7 +8769,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-257":
+		"DS-256":
 		{
 			"dinoindex": 331,
 			"dinoname": "X-Cryolophosaurus",
@@ -8835,7 +8780,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-258":
+		"DS-257":
 		{
 			"dinoindex": 328,
 			"dinoname": "X-Deinosuchus",
@@ -8846,7 +8791,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-259":
+		"DS-258":
 		{
 			"dinoindex": 310,
 			"dinoname": "X-Dunkleosteus",
@@ -8857,7 +8802,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-260":
+		"DS-259":
 		{
 			"dinoindex": 311,
 			"dinoname": "X-Ichthyosaurus",
@@ -8868,7 +8813,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-261":
+		"DS-260":
 		{
 			"dinoindex": 312,
 			"dinoname": "X-Megalodon",
@@ -8879,7 +8824,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-262":
+		"DS-261":
 		{
 			"dinoindex": 313,
 			"dinoname": "X-Mosasaurus",
@@ -8890,7 +8835,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-263":
+		"DS-262":
 		{
 			"dinoindex": 314,
 			"dinoname": "X-Otter",
@@ -8901,7 +8846,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-264":
+		"DS-263":
 		{
 			"dinoindex": 315,
 			"dinoname": "X-Paraceratherium",
@@ -8912,7 +8857,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-265":
+		"DS-264":
 		{
 			"dinoindex": 316,
 			"dinoname": "X-Parasaur",
@@ -8923,7 +8868,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-266":
+		"DS-265":
 		{
 			"dinoindex": 317,
 			"dinoname": "X-Raptor",
@@ -8934,7 +8879,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-267":
+		"DS-266":
 		{
 			"dinoindex": 318,
 			"dinoname": "X-Rex",
@@ -8945,7 +8890,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-268":
+		"DS-267":
 		{
 			"dinoindex": 319,
 			"dinoname": "X-Rock Elemental",
@@ -8956,7 +8901,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-269":
+		"DS-268":
 		{
 			"dinoindex": 320,
 			"dinoname": "X-Sabertooth",
@@ -8967,7 +8912,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-270":
+		"DS-269":
 		{
 			"dinoindex": 321,
 			"dinoname": "X-Sabertooth Salmon",
@@ -8978,7 +8923,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-271":
+		"DS-270":
 		{
 			"dinoindex": 322,
 			"dinoname": "X-Spino",
@@ -8989,7 +8934,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-272":
+		"DS-271":
 		{
 			"dinoindex": 323,
 			"dinoname": "X-Tapejara",
@@ -9000,7 +8945,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-273":
+		"DS-272":
 		{
 			"dinoindex": 324,
 			"dinoname": "X-Triceratops",
@@ -9011,7 +8956,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-274":
+		"DS-273":
 		{
 			"dinoindex": 325,
 			"dinoname": "X-Woolly Rhino",
@@ -9022,7 +8967,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-275":
+		"DS-274":
 		{
 			"dinoindex": 330,
 			"dinoname": "X-Xiphactinus",
@@ -9033,7 +8978,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-276":
+		"DS-275":
 		{
 			"dinoindex": 326,
 			"dinoname": "X-Yutyrannus",
@@ -9044,7 +8989,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-277":
+		"DS-276":
 		{
 			"dinoindex": 266,
 			"dinoname": "Xiphactinus",
@@ -9055,7 +9000,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-278":
+		"DS-277":
 		{
 			"dinoindex": 170,
 			"dinoname": "Yi Ling",
@@ -9066,7 +9011,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-279":
+		"DS-278":
 		{
 			"dinoindex": 22,
 			"dinoname": "Yutyrannus",
@@ -9077,7 +9022,7 @@
 			"reducepointschoosen": [],
 			"bitmaskbool": 8
 		},
-		"DS-280":
+		"DS-279":
 		{
 			"dinoindex": 349,
 			"dinoname": "S-Titanoscorpius",
